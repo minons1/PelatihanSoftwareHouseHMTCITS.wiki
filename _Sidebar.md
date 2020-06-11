@@ -1,5 +1,6 @@
 Modul Pelatihan
 ------
+[Home](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki)
 1. HTML, CSS, Javascript
     - [HTML](https://google.com)
     - [CSS](https://youtube.com)
