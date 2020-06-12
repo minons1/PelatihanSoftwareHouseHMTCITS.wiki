@@ -4,7 +4,7 @@ Modul Pelatihan
 1. HTML, CSS, Javascript
     - [HTML](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/HTML)
     - [CSS](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/CSS)
-    - [Javascript](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/JavaScript
+    - [Javascript](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/JavaScript)
 2. Database & SQL
     - **Belum Tersedia**
 3. PHP & Bootstrap
