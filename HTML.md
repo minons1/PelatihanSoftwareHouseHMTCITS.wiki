@@ -236,5 +236,5 @@ Untuk menulis sebuah halaman HTML maka kita perlu menyimpan kode HTML yang kita 
 </html>
 ```
 **Tampilan**<br>
-    <a href="youtube.com">Klik untuk membuka Youtube</a><br>
-    <a href="google.com">Ini Google</a>
+    <a href="https://www.youtube.com">Klik untuk membuka Youtube</a><br>
+    <a href="https://www.google.com">Ini Google</a>
