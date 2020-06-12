@@ -2,9 +2,9 @@ Modul Pelatihan
 ------
 [**Home**](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki)
 1. HTML, CSS, Javascript
-    - [HTML](https://google.com)
-    - [CSS](https://youtube.com)
-    - [Javascript](https://gmail.com)
+    - [HTML](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/HTML)
+    - [CSS](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/CSS)
+    - [Javascript](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/JavaScript
 2. Database & SQL
     - **Belum Tersedia**
 3. PHP & Bootstrap
