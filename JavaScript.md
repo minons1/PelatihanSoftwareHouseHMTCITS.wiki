@@ -2,8 +2,8 @@
 ### JavaScript
 **JavaScript** adalah sebuah bahasa pemrograman yang bisa digunakan untuk membuat website. Bedanya dengan HTML adalah JavaScript lebih diunggulkan karena bisa dengan dinamis mengubah konten atau elemen dari halaman website yang kita punya. Selain itu JavaScript bisa digunakan bersama dengan HTML untuk membuat halaman website yang dinamis.
 ### Bagaimana JavaScript Bekerja
-**JavaScript** bekerja dengan cara hampir sama dengan HTML yaitu file JavaScript akan dibaca oleh web browser. JavaScript ketika berjalan akan menggunakan DOM API agar bisa berkomunikasi dengan elemen HTML agar halaman website bisa menjadi dinamis, hal ini akan dibahas lebih lanjut pada bagian selanjutnya.
-<img src="img/js1.png">
+**JavaScript** bekerja dengan cara hampir sama dengan HTML yaitu file JavaScript akan dibaca oleh web browser. JavaScript ketika berjalan akan menggunakan DOM API agar bisa berkomunikasi dengan elemen HTML agar halaman website bisa menjadi dinamis, hal ini akan dibahas lebih lanjut pada bagian selanjutnya.<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/js1.png">
 
 ### Implementasi JavaScript
 Terdapat dua cara yang bisa kita gunakan untuk mengimplementasikan JavaScript pada file html, keduanya sama sama menggunakan tag `script`.Tag ini bisa kita tuliskan di head maupun di body.
@@ -92,11 +92,11 @@ Apel
 Kiwi
 ```
 ### Document Object Model (DOM)
-**Document Object Model** atau biasa disebut DOM adalah sebuah API pada JavaScript yang mendefinisikan standar untuk pengaksesan dokumen, dalam hal ini kita akan lebih sering menggunakan DOM untuk mengakses dokumen HTML agar tampilan website bisa menjadi dinamis.
+**Document Object Model** atau biasa disebut DOM adalah sebuah API pada JavaScript yang mendefinisikan standar untuk pengaksesan dokumen, dalam hal ini kita akan lebih sering menggunakan DOM untuk mengakses dokumen HTML agar tampilan website bisa menjadi dinamis.<br>
 <img src="https://www.w3schools.com/js/pic_htmltree.gif"><br>
 **Cara mengakses dan memanipulasi DOM**<br>
 Ada empat method yang bisa kita gunakan untuk mengakses elemen menggunakan DOM
-* By Td <br>`document.getElementById("id");`
+* By Id <br>`document.getElementById("id");`
 * By Tag <br>`document.getElementsByTagName("tagname");`
 * By Class <br>`document.getElementsByClassName("classname");`
 * By CSS Selector <br>`document.querySelector("selector);`  // untuk mengambil satu elemen<br>`document.querySelectorAll("selector);`  // untuk mengambil banyak elemen sekaligus
@@ -115,11 +115,11 @@ Contoh implementasi sederhana DOM
 </body>
 </html>
 ```
-<img src="img/js2.png">
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/js2.png">
 
 ### Events dan Callbacks
 Pada JavaScript kita juga bisa menambahkan event handler pada website yang kita buat, setidaknya ada dua cara yang biasa digunakan untuk menambahkan event listener pada halaman website kita menggunakan JavaScript.
-1. Menggunakan atribut dari elemen HTML yang diambil dari DOM seperti `onclick`, `onmousedown' dan masih banyak lagi.
+1. Menggunakan atribut dari elemen HTML yang diambil dari DOM seperti `onclick`, `onmousedown` dan masih banyak lagi.
 ```
 var button = document.getElementById(“button”);
 button.onclick = handleClick;
@@ -139,4 +139,4 @@ function handleClick() {
 }
 ```
 
-Kedua cara diatas sama sama menggunakan fungsi sebagai aksi dari event yang dilakukan oleh pengguna pada halaman website yang kita buat. Terdapat banyak hal yang bisa kita eksplorasi lebih jauh menggunakan JavaScript untuk membuat halaman website kita menjadi lebih dinamis dan menarik. Harapannya teman teman bisa mencari dan menggali lebih dalam mengenai semua materi yang telah disampaikan hari ini.
+Kedua cara diatas sama sama menggunakan fungsi sebagai aksi dari event yang dilakukan oleh pengguna pada halaman website yang kita buat. <br><br>Terdapat banyak hal yang bisa kita eksplorasi lebih jauh menggunakan JavaScript untuk membuat halaman website kita menjadi lebih dinamis dan menarik.Harapannya teman teman bisa mencari dan menggali lebih dalam mengenai semua materi yang telah disampaikan hari ini.
