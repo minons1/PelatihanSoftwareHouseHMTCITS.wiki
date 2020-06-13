@@ -134,7 +134,64 @@ p{
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css7.png">
 
 ### Grouping and Nesting
-Implementasi CSS secara internal dan external memiliki keunggulan karena bisa menggunakan grouping dan nesting pada selector yang akan dikenai kode CSS. Hal ini akan sangat mempermudah karena kita bisa mengelompokkan selector dengan style yang sama menggunakan grouping dan selector yang spesifik menggunakan nesting
+Implementasi CSS secara internal dan external memiliki keunggulan karena bisa menggunakan grouping dan nesting pada selector yang akan dikenai kode CSS. Hal ini akan sangat mempermudah karena kita bisa mengelompokkan selector dengan style yang sama menggunakan grouping dan selector yang spesifik menggunakan nesting.
+**Grouping**
+```
+h1,h2,h3 {              // semua elemen h1 h2 dan h3 diberi warna tomato
+    color : tomato;
+}
+```
+**Nesting**
+```
+.navbar p{               // Semua elemen p pada elemen dengan id navbar 
+    font-family : arial; // yang akan di set font-familynya sebagai arial
+}
+```
 ### Psdeudo Classes
+**Pseudo Class** pada CSS digunakan untuk mendefinisikan keadaan spesial dari elemen HTML, seperti hover pada button atau div, visited pada sebuah link dan masih banyak lagi.
+**Syntax**
+```
+selector:pseudo-class{
+    property:values;
+}
+```
+Contoh implementasi sederhana pseudo-class
+```
+a:hover {          // ketika elemen a di hover maka warnanya diubah
+  color: #FF00FF;
+}
+```
 ### Background Images
 ### Specificity
+Apa itu CSS Specificity? Jika ada 2 atau lebih CSS Rules yang konflik pada element yang sama, browser akan mengikuti rule dengan level paling spesifik. Jika rules yang mengalami konflik berada pada level specificity yang sama, maka browser akan mengikuti rule yang paling akhir didefinisikan.
+</br>
+Ada 4 kategori specificity level:
+</br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css8.png">
+</br>
+1. Inline styles
+Contohnya
+```
+<button style="color: red">Click me</button>
+```
+2. ID
+Contohnya
+```
+#cat{
+ color: red;
+}
+```
+3. Class, Pseudo-Class, dan Attribute
+Contohnya
+```
+.cat{
+ color: red;
+}
+```
+4. Element dan Pseudo-Element
+Contohnya
+```
+button{
+ background: orange;
+}
+```
