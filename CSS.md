@@ -10,7 +10,7 @@ Cascading Style Sheet atau biasa disingkat CSS adalah bahasa yang digunakan untu
 </html>
 ```
 <br>
-<img src="img/css1.png">
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css1.png">
 
 ### Penggunaan CSS
 Ada tiga cara yang bisa digunakan untuk menggunakan CSS pada halaman website.
@@ -19,7 +19,7 @@ Ada tiga cara yang bisa digunakan untuk menggunakan CSS pada halaman website.
 <p style="color:red">Tulisan warna merah</p>
 ```
 <br>
-<img src="img/css2.png">
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css2.png">
 
 2. **Internal** Kode CSS dituliskan didalam tag `<style></style>` pada tag head pada file HTML.
 ```
@@ -38,7 +38,7 @@ Ada tiga cara yang bisa digunakan untuk menggunakan CSS pada halaman website.
 </html>
 ```
 <br>
-<img src="img/css3.png">
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css3.png">
 
 3. **Eksternal** Kode CSS dituliskan pada file terpisah dengan ekstensi `.css`, kemudian pada file html menambahkan tag `link` untuk mengimport file CSS yang telah dibuat.
 
@@ -61,7 +61,7 @@ p{
 </html>
 ```
 <br>
-<img src="img/css4.png">
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css4.png">
 
 ### Selectors,Properties dan Values
 Penulisan kode CSS mengikuti aturan Selectors, Properties dan Values. Aturan ini digunakan ketika kita menggunakan implementasi CSS secara internal dan external.Sedangkan jika kita menggunakan in-line maka kita mengikuti aturan properties values saja<br>**Contoh**
@@ -103,13 +103,13 @@ p{
 }
 ```
 <br>
-<img src="img/css5.png">
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css5.png">
 
 ### Margins and Padding
 `Margin` adalah properti yang digunakan untuk mendefinisikan ruangan disekeliling elemen, yang berada diluar border. Sedangkan `Padding` adalah properti yang digunakan untuk mendefinisikan ruangan disekeliling elemen, yang berada didalam border.<br>
 Untuk lebih jelasnya perhatikan gambar berikut
 <br>
-<img src="img/css6.png"><br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css6.png"><br>
 contoh implementasi margin dan padding
 ```
 p {
@@ -131,7 +131,7 @@ p{
 }
 ```
 <br>
-<img src="img/css7.png">
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css7.png">
 
 ### Grouping and Nesting
 Implementasi CSS secara internal dan external memiliki keunggulan karena bisa menggunakan grouping dan nesting pada selector yang akan dikenai kode CSS. Hal ini akan sangat mempermudah karena kita bisa mengelompokkan selector dengan style yang sama menggunakan grouping dan selector yang spesifik menggunakan nesting
