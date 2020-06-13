@@ -161,7 +161,113 @@ a:hover {          // ketika elemen a di hover maka warnanya diubah
   color: #FF00FF;
 }
 ```
-### Background Images
+### Background
+#### background-color
+Properti **background-color** menentukan warna background dari sebuah element.
+</br>
+Contoh:
+```
+body {
+  background-color: red;
+}
+h1 {
+  background-color: #ffff00;
+}
+
+div {
+  background-color: rgb(0, 255, 0);
+}
+
+p {
+  background-color: rgba(0, 0, 255, 1);
+}
+```
+##### Opacity / Transparency
+Property **opacity** menentukan tingkat opacity/transparency dari sebuah elemen. Nilainya dari 0.0 - 1.0. Semakin rendah nilainya, maka akan semakin transparan.
+</br>
+Contoh:
+```
+div {
+  background-color: green;
+  opacity: 0.3;
+}
+```
+**Menggunakan RGBA**
+</br>
+Contoh:
+```
+div {
+  background-color: rgba(0, 255, 0, 0.3);
+}
+```
+#### background-image
+Properti **background-image** menentukan sebuah gambar yang digunakan sebagai background dari sebuah element.
+</br>
+Contoh:
+```
+body{
+  background-image: url("paper.jpg");
+}
+```
+#### background-repeat
+Secara default, properti **background-image** mengulang sebuah gambar secara horizontal dan vertical. Untuk mengaturnya dapat menggunakan properti **background-repeat**.
+Terdapat 4 nilai dari background-repeat, yaitu:
+1. repeat : mengulang gambar secara horizontal dan vertical
+2. repeat-x : mengulang gambar secara horizontal
+3. repeat-y : mengulang gambar secara vertical
+4. no-repeat : hanya memperlihatnya background image sekali
+
+Contoh:
+```
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+}
+```
+#### background-position
+Properti **background-position** digunakan untuk mengatur posisi dari background image.
+Contoh:
+```
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+```
+#### background-attachment
+Properti **background-position** digunakan untuk mengatur apakah background image harus **scroll** atau **fixed**.
+Contoh:
+```
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-attachment: fixed;
+}
+```
+#### Background - Shorthand
+Untuk mempersingkat code, kita juga dapat mendefinisikan semua properti background dalam 1 property. Ini disebut sebagai shorthand property.
+Contoh kode awal:
+```
+body {
+  background-color: #ffffff;
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+```
+Contoh menggunakan shorthand:
+```
+body {
+  background: #ffffff url("img_tree.png") no-repeat right top;
+}
+```
+Saat menggunakan property shorthand, urutan dari nilai properti adalah sebagai berikut:
+1. background-color
+2. background-image
+3. background-repeat
+4. background-attachment
+5. background-position
 ### Specificity
 Apa itu CSS Specificity? Jika ada 2 atau lebih CSS Rules yang konflik pada element yang sama, browser akan mengikuti rule dengan level paling spesifik. Jika rules yang mengalami konflik berada pada level specificity yang sama, maka browser akan mengikuti rule yang paling akhir didefinisikan.
 </br>
