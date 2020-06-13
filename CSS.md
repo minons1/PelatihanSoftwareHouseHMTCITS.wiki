@@ -162,10 +162,8 @@ a:hover {          // ketika elemen a di hover maka warnanya diubah
 }
 ```
 ### Background
-#### background-color
+* **background-color** <br/>
 Properti **background-color** menentukan warna background dari sebuah element.
-</br>
-Contoh:
 ```
 body {
   background-color: red;
@@ -182,34 +180,30 @@ p {
   background-color: rgba(0, 0, 255, 1);
 }
 ```
-##### Opacity / Transparency
+* **Opacity / Transparency**<br/>
 Property **opacity** menentukan tingkat opacity/transparency dari sebuah elemen. Nilainya dari 0.0 - 1.0. Semakin rendah nilainya, maka akan semakin transparan.
-</br>
-Contoh:
+
 ```
 div {
   background-color: green;
   opacity: 0.3;
 }
 ```
-**Menggunakan RGBA**
-</br>
-Contoh:
+
+* **Menggunakan RGBA**
 ```
 div {
   background-color: rgba(0, 255, 0, 0.3);
 }
 ```
-#### background-image
+* **background-image**<br/>
 Properti **background-image** menentukan sebuah gambar yang digunakan sebagai background dari sebuah element.
-</br>
-Contoh:
 ```
 body{
   background-image: url("paper.jpg");
 }
 ```
-#### background-repeat
+* **background-repeat**<br/>
 Secara default, properti **background-image** mengulang sebuah gambar secara horizontal dan vertical. Untuk mengaturnya dapat menggunakan properti **background-repeat**.
 Terdapat 4 nilai dari background-repeat, yaitu:
 1. repeat : mengulang gambar secara horizontal dan vertical
@@ -224,9 +218,8 @@ body {
   background-repeat: no-repeat;
 }
 ```
-#### background-position
+* **background-position**<br/>
 Properti **background-position** digunakan untuk mengatur posisi dari background image.
-Contoh:
 ```
 body {
   background-image: url("img_tree.png");
@@ -234,9 +227,8 @@ body {
   background-position: right top;
 }
 ```
-#### background-attachment
+* **background-attachment**<br/>
 Properti **background-position** digunakan untuk mengatur apakah background image harus **scroll** atau **fixed**.
-Contoh:
 ```
 body {
   background-image: url("img_tree.png");
@@ -245,8 +237,9 @@ body {
   background-attachment: fixed;
 }
 ```
-#### Background - Shorthand
+* **Background - Shorthand**
 Untuk mempersingkat code, kita juga dapat mendefinisikan semua properti background dalam 1 property. Ini disebut sebagai shorthand property.
+<br/><br/>
 Contoh kode awal:
 ```
 body {
@@ -270,32 +263,29 @@ Saat menggunakan property shorthand, urutan dari nilai properti adalah sebagai b
 5. background-position
 ### Specificity
 Apa itu CSS Specificity? Jika ada 2 atau lebih CSS Rules yang konflik pada element yang sama, browser akan mengikuti rule dengan level paling spesifik. Jika rules yang mengalami konflik berada pada level specificity yang sama, maka browser akan mengikuti rule yang paling akhir didefinisikan.
-</br>
+<br/>
+<br/>
 Ada 4 kategori specificity level:
-</br>
+<br/>
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/css8.png">
-</br>
+<br/>
 1. Inline styles
-Contohnya
 ```
 <button style="color: red">Click me</button>
 ```
 2. ID
-Contohnya
 ```
 #cat{
  color: red;
 }
 ```
 3. Class, Pseudo-Class, dan Attribute
-Contohnya
 ```
 .cat{
  color: red;
 }
 ```
 4. Element dan Pseudo-Element
-Contohnya
 ```
 button{
  background: orange;
