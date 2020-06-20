@@ -8,6 +8,18 @@
 * **Field**<br>Lokasi penyimpanan untuk salah satu elemen data atribut.
 * **Record**<br>Kumpulan dari field yang berhubungan satu sama lain
 
-Gambar yang membantu pemahaman istilah pada database
+Gambar yang membantu pemahaman istilah pada database<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/db1.png">
 
+### Konsep key pada Database
+**Key** pada database adalah elemen record yang dipakai untuk menemukan record tersebut pada waktu akses. Konsep key merupakan konsep yang penting untuk dipahami agar bisa merancang database yang baik. Terdapat beberapa jenis key
+* ****
+* ****
+* ****
+* ****
+* ****
+* ****
+
+### Database Management System (DBMS)
+**Database Management System** atau yang biasa disebut sebagai **DBMS**
  
