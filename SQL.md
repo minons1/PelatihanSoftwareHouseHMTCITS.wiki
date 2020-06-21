@@ -49,3 +49,91 @@ RENAME TABLE Mahasiswa TO MHS;  // Mengganti nama tabel Mahasiswa menjadi MHS
 DROP Table MHS;                // Menghapus tabel MHS
 ```
 ### Data Manipulation Language (DML)
+* **Insert Into** digunakan untuk memasukkan record baru kedalam tabel.
+```
+INSERT INTO Mahasiswa(NRP,Nama,usia,semester)
+VALUES ('05111940000001','Adi',19,3);
+```
+* **Delete** digunakan untuk menghapus record yang sudah ada pada tabel.
+```
+DELETE FROM Mahasiswa WHERE Nama='Adi';
+```
+* **Update** digunakan untuk mengubah record yang sudah ada pada tabel.
+```
+UPDATE Mahasiswa
+SET Semester=4
+WHERE Semester = 3;
+```
+* **Select** digunakan untuk mengambil data dari database. Bisa menambahkan klausa `DISTINCT` jika ingin menampilkan data tunggal(yang ganda ditampilkan satu kali).
+```
+SELECT NRP,Nama          // menampilkan data nrp dan nama dari tabel mahasiswa
+FROM Mahasiswa;
+```
+* **Where** digunakan sebagai filter dari record.
+```
+SELECT Nama               // menampilkan data nama mahasiswa dengan usia 20
+FROM Mahasiswa
+WHERE Usia=20;
+```
+* **Like** digunakan sebagai operator pada klausa where untuk mencari dengan pola tertentu. `%` berarti 0 atau banyak karakter, `_` berarti 1 karakter. 
+```
+SELECT Nama               // mencari data nama dengan awalan muhammad
+FROM Mahasiswa
+WHERE Nama LIKE 'muhammad%'      
+```
+* **Between** digunakan sebagai operator untuk rentang nilai.
+```
+SELECT NRP,Nama           // menampilkan nrp dan nama dari tabel mahasiswa yang usianya diantara 17 hingga 20
+FROM Mahasiswa
+WHERE Usia BETWEEN 17 AND 20;
+```
+* **In & Not In** digunakan untuk membandingkan nilai dengan sekumpulan nilai. Kumpulan nilai bisa berupa nilai yang diisikan atau query tunggal(menghasilkan satu kolom saja)
+```
+SELECT Nama               // menampilkan nama dari tabel mahasiswa yang usianya masuk didalam kelompok 18 dan 20
+FROM Mahasiswa
+WHERE Usia IN (18,20);
+```
+* **Order by** digunakan untuk menampilkan record secara urutan ascending / descending.
+```
+SELECT Nama               // menampilkan nama dari tabel mahasiswa diurutkan secara ascending
+FROM Mahasiswa
+ORDER BY Nama ASC;
+```
+* **Min and Max** digunakan untuk menampilkan nilai terkecil MIN() dari kolom dan nilai terbesar MAX().
+```
+SELECT MIN(Usia)          // menampilkan usia terkecil dari tabel mahasiswa 
+FROM Mahasiswa;
+```
+* **Count, Avg, Sum** Biasa disebut sebagai fungsi agregasi. COUNT()digunakan untuk menghitung jumlah baris yang sesui dengan kriteria. AVG() digunakan untuk emnghitung rata-rata data kolom yang bertipe numerik. SUM() digunakan unuk menghitung total data dalam kolom yang bertipe numerik.
+```
+SELECT AVG(Usia)               // menampilkan rata rata usia dari tabel mahasiswa
+FROM Mahasiswa;
+```
+* **Group by** digunakan untuk mengelompokkan baris yang memiliki nilai yang sama. Biasanya digunakan bersamaan dengan fungsi agregasi.
+```
+SELECT Usia,COUNT(Nama)        // menampilkan jumlah nama berdasarkan usia  
+FROM Mahasiswa
+GROUP BY Usia;
+```
+* **Having** digunakan ketika kita memakai fungsi agregasi untuk memfilter.
+```
+SELECT Usia,COUNT(Nama)        // menampilkan jumlah nama berdasarkan usia  yang totalnya kurang dari 10
+FROM Mahasiswa
+GROUP BY Usia
+HAVING COUNT(Nama)<10;
+```
+* **Union** digunakan untuk menggabungkan dua tabel dengan jumlah kolom dan tipe data yang sama. Klausa `ALL` bisa ditambahkan untuk menampilkan nilai yang duplikat.
+```
+SELECT Nama                    // menampilkan data nama gabungan dari tabel mahasiswa dan dosen
+FROM Mahasiswa
+UNION
+SELECT Nama
+FROM Dosen
+ORDER BY Nama;
+```
+* Join<br>
+1. Inner Join
+2. Left Join
+3. Right Join
+4. Full Join
+
