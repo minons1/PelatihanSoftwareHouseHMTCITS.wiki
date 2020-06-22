@@ -132,8 +132,8 @@ FROM Dosen
 ORDER BY Nama;
 ```
 * Join<br>
-1. Inner Join
-2. Left Join
-3. Right Join
-4. Full Join
+1. Inner Join : Mengembalikan record yang memiliki nilai yang cocok di kedua tabel
+2. Left Join : Mengembalikan semua record dari tabel kiri, dan catatan yang cocok dari tabel kanan
+3. Right Join : Mengembalikan semua record dari tabel kanan, dan catatan yang cocok dari tabel kiri
+4. Full Join : Mengembalikan semua record saat ada kecocokan di tabel kiri atau kanan
 
