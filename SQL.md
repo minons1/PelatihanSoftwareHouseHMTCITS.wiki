@@ -132,8 +132,68 @@ FROM Dosen
 ORDER BY Nama;
 ```
 * Join<br>
-1. Inner Join : Mengembalikan record yang memiliki nilai yang cocok di kedua tabel
-2. Left Join : Mengembalikan semua record dari tabel kiri, dan catatan yang cocok dari tabel kanan
-3. Right Join : Mengembalikan semua record dari tabel kanan, dan catatan yang cocok dari tabel kiri
-4. Full Join : Mengembalikan semua record saat ada kecocokan di tabel kiri atau kanan
-
+1. <b>Inner Join</b> : Mengembalikan record yang memiliki nilai yang cocok di kedua tabel<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/sql1.gif"><br>
+**Syntax:**
+```
+SELECT column_name(s)
+FROM table1
+INNER JOIN table2
+ON table1.column_name = table2.column_name;
+```
+**Contoh:**
+```
+SELECT Orders.OrderID, Customers.CustomerName          // menampilkan data dari OrderID dan CustomerName
+FROM Orders
+INNER JOIN Customers ON Orders.CustomerID = Customers.CustomerID;
+```
+2. <b>Left Join</b> : Mengembalikan semua record dari tabel kiri, dan catatan yang cocok dari tabel kanan<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/sql2.gif"><br>
+**Syntax:**
+```
+SELECT column_name(s)
+FROM table1
+LEFT JOIN table2
+ON table1.column_name = table2.column_name;
+```
+**Contoh:**
+```
+SELECT Customers.CustomerName, Orders.OrderID         // menampilkan data OrderID dari Customer
+FROM Customers
+LEFT JOIN Orders
+ON Customers.CustomerID=Orders.CustomerID
+ORDER BY Customers.CustomerName;
+```
+3. <b>Right Join</b> : Mengembalikan semua record dari tabel kanan, dan catatan yang cocok dari tabel kiri<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/sql3.gif"><br>
+**Syntax:**
+```
+SELECT column_name(s)
+FROM table1
+RIGHT JOIN table2
+ON table1.column_name = table2.column_name;
+```
+**Contoh:**
+```
+SELECT Orders.OrderID, Employees.LastName, Employees.FirstName     // Menampilkan OrderId yang dilayani oleh Employee
+FROM Orders
+RIGHT JOIN Employees ON Orders.EmployeeID = Employees.EmployeeID
+ORDER BY Orders.OrderID;
+```
+4. <b>Full Join</b> : Mengembalikan semua record saat ada kecocokan di tabel kiri atau kanan<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/sql4.gif"><br>
+**Syntax:**
+```
+SELECT column_name(s)
+FROM table1
+FULL OUTER JOIN table2
+ON table1.column_name = table2.column_name
+WHERE condition;
+```
+**Contoh:**
+```
+SELECT Customers.CustomerName, Orders.OrderID      // menampilkan data OrderID dari Customer
+FROM Customers
+FULL OUTER JOIN Orders ON Customers.CustomerID=Orders.CustomerID
+ORDER BY Customers.CustomerName;
+```
