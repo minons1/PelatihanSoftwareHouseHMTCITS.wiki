@@ -9,7 +9,8 @@ Modul Pelatihan
     - [Database](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/Database)
     - [SQL](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/SQL)
 3. PHP & Bootstrap
-    - **Belum Tersedia**
+    - [PHP](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/PHP)
+    - [Bootstrap](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/Bootstrap)
 4. Laravel & GIT
     - **Belum Tersedia**
 5. Wordpress
