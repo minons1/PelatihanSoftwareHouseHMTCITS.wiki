@@ -1,1 +1,16 @@
-*a*
+## Belajar Menggunakan Bootstrap
+### Perkenalan Bootstrap
+Bootstrap adalah framework(kerangka kerja) front-end yang digunakan untuk memudahkan proses pembangunan web yang bertujuan untuk membuat halaman web yang responsive. Website yang responsif adalah website yang bisa menyesuaikan tampilannya agar terlihat bagus untuk berbagai ukuran device mulai tampilan kecil di smartphone hingga tampilan besar di desktop.
+### Cara menggunakan Bootstrap
+Ada dua cara untuk dapat menggunakan bootstrap pada website yang kita buat
+1. **Menggunakan CDN**<br>Cara pertama ini memungkinkan kita untuk menggunakan bootstrap tanpa mengunduh file yang diperlukan untuk menggunakan bootstrap. CDN dituliskan pada halaman HTML bagian head.
+```
+<!-- CSS only -->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
+
+<!-- JS, Popper.js, and jQuery -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
+```
+2. **Mendowload file Bootstrap**<br>Cara ini mengharuskan kita untuk mendownload file bootstrap dari [getbootstrap.com](https://getbootstrap.com/). Setelah mendownload file bootstrap kita tetap harus mengincludekan file yang sudah didowload kedalam halaman HTML kita seperti mengincludekan file CSS dan JavaScript eksternal.
