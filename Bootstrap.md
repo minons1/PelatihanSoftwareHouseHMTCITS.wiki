@@ -79,9 +79,46 @@ Pada contoh diatas kita membuat 3 grid dengan ukuran 4,2 dan 6 bisa dilihat perb
 ```
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot5.png">
 
-* **Navbar**<br>
-* **Jumbotron**<br>
-* **Images**<br>
-* **Cards**<br>
+* **Navbar**<br>Dengan Bootstrap kita bisa membuat navbar yang responsif. Navbar pada Bootstrap digunakan dengan menambahkan `navbar` dan agar bisa responsif ditambahkan `navbar-expand-sm|md|lg|xl`. Pada navbar bootstrap elemen lain yang ingin ditambahkan juga memungkinkan dimasukkan dalam navbar seperti form link dan lain sebagainya. Beikut contoh navbar sederhana menggunakan Bootstrap.
+```
+<nav class="navbar navbar-expand-sm bg-light">
+    <ul class="navbar-nav">
+        <li class="nav-item">
+        <a class="nav-link" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link" href="#">Away</a>
+        </li>
+    </ul>
+</nav>
+```
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot6.png">
+
+* **Jumbotron**<br>Jumbotron digunakan untuk menarik perhatian pengunjung website kita. Bootstrap mendukung pembuatan jumotron pada halaman website kita. Cara menggunakannya yaitu dengan menambahkan class `jumbotron`. Didalam jumbotron kita bisa memasukkan hampir semua elemen HTML dan Bootstrap yang kita inginkan. Untuk membuat isi jumbotron memiliki lebar yang sama dengan lebar device kita bisa menambahkan `jumbotron-fluid`.
+```
+<div class="jumbotron jumbotron-fluid">
+    <div class="container">
+        <h1>Contoh Jumbotron</h1>      
+        <p>Jumbotron adalah yang sedang kalian lihat</p>
+    </div>
+</div>
+```
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot7.png">
+
+* **Cards**<br>Pada Bootstrap Card adalah sebuah kotak dengan padding disekitarnya. Biasa digunakan untuk membuat paket informasi yang bisa berisi gambar tulisan button dan lain sebagainya. Elemen HTML bisa digunakan didalam cards. 
+```
+<div class="container">
+    <div class="card" style="width: 400px; margin-top: 20px;">
+        <div class="card-body">
+            <h4 class="card-title">JUDUL KARTU</h4>
+            <p class="card-text">INI TULISAN</p>
+            <a href="#" class="card-link">INI LINK</a>
+            <a href="#" class="card-link">INI LINK JUGA</a>
+        </div>
+    </div>
+</div>
+```
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot8.png">
+
 
 Selain yang telah dijelaskan pada modul kali ini masih banyak lagi yang bisa dilakukan oleh bootstrap seperti membuat form, Carousel dan banyak lagi yang bisa kalian eksplor di [W3school](https://www.w3schools.com/bootstrap4/default.asp) atau [Docs](https://getbootstrap.com/docs/4.5/getting-started/introduction/) pada halaman resmi Bootstrap.
