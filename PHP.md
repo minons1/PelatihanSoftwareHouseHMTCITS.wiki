@@ -41,3 +41,83 @@ Di dalam file php, kalian juga bisa menuliskan kode HTML, seperti berikut.
 ```
 Maka tampilannya akan menjadi seperti berikut ini.<br>
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/php5.PNG"><br><br>
+
+# Variabel
+Untuk mendeklarasikan variabel di PHP, kita bisa menuliskan `$` di depan nama variabel, tanpa harus mendeklarsikan tipe datanya. Contoh
+```
+<?php
+$nama = "Kekeyi";
+```
+Contoh di atas merupakan cara mendeklarasikan variabel string pada PHP.
+# Tipe Data
+PHP mendukung beberapa tipe data, antara lain sebagai berikut:
+* String<br>
+  Untuk mendeklarasikan tipe data string, dapat menggunakan tanda single quotes (`'`) atau double quotes (`"`). Contoh:
+  ```
+  <?php
+  $x = "Hello world!";
+  $y = 'Hello world!';
+
+  echo $x;
+  echo "<br>";
+  echo $y;
+  ```
+* Integer<br>
+  Pada contoh berikut, fungsi output menggunakan `var_dump()` yang mengembalikan tipe data serta nilai dari variabel.
+  ```
+  <?php
+  $x = 5985;
+  var_dump($x);
+  ```
+* Float<br>
+  Langsung ke contoh aja ya kita bre.
+  ```
+  <?php
+  $x = 10.365;
+  var_dump($x);
+  ```
+* Boolean<br>
+  Contoh lagi bre.
+  ```
+  <?php
+  $x = true;
+  $y = false;
+
+  var_dump($x);
+  echo "<br>";
+  var_dump($y);
+  ```
+* Array<br>
+  Tipe data array bisa menyimpan banyak nilai dan tipe data sekaligus. Contohnya:
+  ```
+  <?php
+  $x = array("Kekeyi", 2020, 20.20, true);
+  var_dump($x);
+  ```
+* Object<br>
+  Untuk yang ini, kita gunakan dalam `Object Oriented Programming`. Kita dapat menggunakan class, bisa berisi berbagai macam variabel, fungsi, dll. Contoh:
+  ```
+  <?php
+  class Car {
+    public $model;
+    function Brand() {
+      $this->model = "VW";
+    }
+  }
+  // create an object
+  $herbie = new Car();
+  $herbie->Brand();
+
+  // show object properties
+  var_dump($herbie->model);
+  ```
+* NULL<br>
+  Seperti namanya, NULL, tipe data berisikan data yang kosong. Contoh:
+  ```
+  <?php
+  $x = "Hello world!";
+  $x = null;
+  var_dump($x);
+  ```
+* Resource<br>
+  Tipe data ini bukanlah tipe data yang sebenarnya. Tipe data ini menyimpan referensi fungsi dan resource eksternal PHP.
