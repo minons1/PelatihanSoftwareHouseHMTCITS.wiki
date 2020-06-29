@@ -4,4 +4,4 @@ Buatlah Aplikasi Web yang memiliki fitur `Register`, `Login`, `CRUD` (`Create`, 
 * CRUD : [Link](https://www.petanikode.com/tutorial-php-mysql/)
 * Search : [Link](https://stackoverflow.com/questions/35752944/php-mysql-search-functionality)
 
-<br> Link pengumpulan tugas: 
+<br> Pengumpulan tugas: [Link](https://forms.gle/HfHa1ybpRn1KGtN59)
