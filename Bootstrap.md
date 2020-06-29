@@ -14,3 +14,17 @@ Ada dua cara untuk dapat menggunakan bootstrap pada website yang kita buat
 <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
 ```
 2. **Mendowload file Bootstrap**<br>Cara ini mengharuskan kita untuk mendownload file bootstrap dari [getbootstrap.com](https://getbootstrap.com/). Setelah mendownload file bootstrap kita tetap harus mengincludekan file yang sudah didowload kedalam halaman HTML kita seperti mengincludekan file CSS dan JavaScript eksternal.
+### Upgrade ke Bootstrap
+Dulu sewaktu kita menggunakan CSS untuk membuat tampilan website kita lebih menarik, kita mendefinisikan sendiri masing masing style dari elemen pada halaman website kita. Sekaragn dengan menggunakan Bootstrap semua jadi lebih mudah karena kita dapat menggunakan langsung style yang sudah disediakan oleh Bootstrap dengan menginclude-kan style yang kita inginkan pada atribut class di tiap elemen. Contoh
+```
+<div class="container bg-dark text-white">INI CONTAINER</div>      // menggunakan container, background hitam dan text putih
+```
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot1.png">
+
+### Bekerja dengan Bootstrap
+* **Container**<br>Container digunakan sebagai wadah untuk elemen yang ingin dimasukkan. Pada Bootstrap ada dua macam container yaitu `container` dan `container-fluid`. Perbedaannya hanya terletak pada lebar dari `container-fluid` selalu mengikuti lebar layar sedangkan `container` tidak.
+```
+<div class="container bg-dark text-white">INI CONTAINER</div>
+<div class="container-fluid bg-primary">INI CONTAINER FLUID</div>
+```
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot2.png">
