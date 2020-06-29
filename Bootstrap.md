@@ -3,7 +3,7 @@
 Bootstrap adalah framework(kerangka kerja) front-end yang digunakan untuk memudahkan proses pembangunan web yang bertujuan untuk membuat halaman web yang responsive. Website yang responsif adalah website yang bisa menyesuaikan tampilannya agar terlihat bagus untuk berbagai ukuran device mulai tampilan kecil di smartphone hingga tampilan besar di desktop.
 ### Cara menggunakan Bootstrap
 Ada dua cara untuk dapat menggunakan bootstrap pada website yang kita buat
-1. **Menggunakan CDN**<br>Cara pertama ini memungkinkan kita untuk menggunakan bootstrap tanpa mengunduh file yang diperlukan untuk menggunakan bootstrap. CDN dituliskan pada halaman HTML bagian head.
+1. **Menggunakan CDN**<br>Cara pertama ini memungkinkan kita untuk menggunakan bootstrap tanpa mengunduh file yang diperlukan untuk menggunakan bootstrap. CDN harus dituliskan pada halaman HTML agar dapat menggunakan Bootstrap.
 ```
 <!-- CSS only -->
 <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
@@ -28,3 +28,14 @@ Dulu sewaktu kita menggunakan CSS untuk membuat tampilan website kita lebih mena
 <div class="container-fluid bg-primary">INI CONTAINER FLUID</div>
 ```
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot2.png">
+
+* **Grid**
+* **Colors**
+* **Table**
+* **Button**
+* **Navbar**
+* **Jumbotron**
+* **Images**
+* **Cards**
+
+Selain yang telah dijelaskan pada modul kali ini masih banyak lagi yang bisa dilakukan oleh bootstrap seperti membuat form, Carousel dan banyak lagi yang bisa kalian eksplor di [W3school](https://www.w3schools.com/bootstrap4/default.asp) atau [Docs](https://getbootstrap.com/docs/4.5/getting-started/introduction/) pada halaman resmi Bootstrap.
