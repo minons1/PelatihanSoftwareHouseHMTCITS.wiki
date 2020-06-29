@@ -121,3 +121,48 @@ PHP mendukung beberapa tipe data, antara lain sebagai berikut:
   ```
 * Resource<br>
   Tipe data ini bukanlah tipe data yang sebenarnya. Tipe data ini menyimpan referensi fungsi dan resource eksternal PHP.
+# Membuat Koneksi ke MySql
+Sebelum kita bisa menggunakan database, kita perlu mengkoneksikannya terlebih dahulu. Caranya adalah dengan menjalankan kode sebagai berikut.
+```
+<?php
+$servername = "localhost";
+$username = "username";
+$password = "password";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password);
+
+// Check connection
+if ($conn->connect_error) {
+  die("Connection failed: " . $conn->connect_error);
+}
+echo "Connected successfully";
+```
+
+# Menjalankan SQL Query
+Setelah sudah terknoksi kan dengan database, maka kita bisa menggunakan query yang sudah kita pelajari pada materi minggu sebelumnya. Salah satu contohnya adalah sebagai berikut.
+```
+<?php
+$servername = "localhost";
+$username = "username";
+$password = "password";
+$dbname = "myDB";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password, $dbname);
+// Check connection
+if ($conn->connect_error) {
+  die("Connection failed: " . $conn->connect_error);
+}
+
+$sql = "INSERT INTO MyGuests (firstname, lastname, email)
+VALUES ('John', 'Doe', 'john@example.com')";
+
+if ($conn->query($sql) === TRUE) {
+  echo "New record created successfully";
+} else {
+  echo "Error: " . $sql . "<br>" . $conn->error;
+}
+
+$conn->close();
+```
