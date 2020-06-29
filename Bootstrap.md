@@ -29,13 +29,59 @@ Dulu sewaktu kita menggunakan CSS untuk membuat tampilan website kita lebih mena
 ```
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot2.png">
 
-* **Grid**
-* **Colors**
-* **Table**
-* **Button**
-* **Navbar**
-* **Jumbotron**
-* **Images**
-* **Cards**
+* **Grid**<br>Pada Bootstrap kita bisa menggunakan grid system yang dibuat dari flexbox. Grid pada Bootstrap support hingga 12 kolom. Jumlah pada grid yang didefinisikan harus berjumlah 12 jika kurang maka tidak akan memenuhi layar dari halaman website. 
+```
+<div class="row">
+    <div class="col-sm-4 text-center bg-success">GRID</div>
+    <div class="col-sm-2 text-center">GRID</div>
+    <div class="col-sm-6 text-center bg-danger">GRID</div>
+</div>
+```
+Pada contoh diatas kita membuat 3 grid dengan ukuran 4,2 dan 6 bisa dilihat perbedaan ukuran pada gambar dibawah<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot3.png">
+
+* **Colors**<br>Bootstrap memiliki pendefinisian warna berdasar makna. Seperti merah untuk gagal, hijau untuk berhasil, kuning untuk peringatan dan lain sebagainya. Colors bisa digunakan untuk berbagai macam kebutuhan seperti text ,background, table, button dan lain lain.
+```
+<p class="text-muted">muted.</p>
+<p class="text-primary">important</p>
+<p class="text-success">success</p>
+<p class="text-info">information</p>
+<p class="text-warning">warning</p>
+<p class="text-danger">danger</p>
+<p class="text-secondary">secondary</p>
+<p class="text-dark">dark</p>
+<p class="text-body">body</p>
+<p class="text-light bg-warning">light (background warning)</p>
+<p class="text-white bg-dark">white (background dark)</p>
+```
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot4.png">
+
+* **Table**<br>Bootstrap mempermudah kita untuk membuat tabel yang responsif dan design yang bagus. Untuk menggunakan tabel yang disediakan oleh Bootstrap maka kita harus menggunakan class `table` pada tabel yang kita buat. Ada beberapa opsi yang bisa dipilih seperti `table-hover` untuk memberi efek hover, `table-striped` untuk memberi efek strip, `table-dark` untuk memberikan warna dark dan banyak lagi yang bisa kalian eksplor lebih lanjut. Penggunaan class untuk tabel bisa digabung untuk membuat gabungan beberapa efek berbeda.
+```
+<table class="table table-striped">
+    <thead>
+        <tr class="table-danger">
+            <th>Nomor</th>
+            <th>Nama</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Ani</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Budi</td>
+        </tr>
+    </tbody>
+</table>
+```
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/boot5.png">
+
+* **Navbar**<br>
+* **Jumbotron**<br>
+* **Images**<br>
+* **Cards**<br>
 
 Selain yang telah dijelaskan pada modul kali ini masih banyak lagi yang bisa dilakukan oleh bootstrap seperti membuat form, Carousel dan banyak lagi yang bisa kalian eksplor di [W3school](https://www.w3schools.com/bootstrap4/default.asp) atau [Docs](https://getbootstrap.com/docs/4.5/getting-started/introduction/) pada halaman resmi Bootstrap.
