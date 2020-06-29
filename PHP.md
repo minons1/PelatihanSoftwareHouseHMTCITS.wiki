@@ -166,3 +166,5 @@ if ($conn->query($sql) === TRUE) {
 
 $conn->close();
 ```
+# Tutorial Contoh Kasus
+Agar kalian dapat lebih paham dalam penggunaannya kalian bisa melihat dan mencoba tutorial CRUD (Create, Read, Update, Delete) dari situs [Petani Kode]('https://www.petanikode.com/tutorial-php-mysql/').
