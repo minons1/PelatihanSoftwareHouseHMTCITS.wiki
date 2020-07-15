@@ -22,8 +22,11 @@
 5. Tugas dikerjakan berkelompok (2 atau 3 orang) berkolaborasi menggunakan github
 6. Pengumpulan tugas berupa link video demo aplikasi dan link repository github
 
-## Deadline:
+## Deadline
 Sabtu, 25 Juli 2020 pukul 23.59 WIB
+
+## Link Pengumpulan
+https://forms.gle/LtshM5SdrExDUCHn7
 
 ## Catatan
 Kreasikan sesuai dengan kreatifitas kelompok masing-masing.
