@@ -16,7 +16,8 @@
 Terlihat bahwa project laravel terlah berhasil di deploy ke localhost dengan menggunakan port 8000.
 7. Lihat project laravel kalian yang sudah di deploy dengan browser, dengan link `localhost:8000` atau `127.0.0.1:8000`. Maka tampilan yang terlihat akan terlihat seperti berikut.<br>
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/laravel2.PNG"><br><br>
-## Konfigurasi Laravel
+
+# Konfigurasi Laravel
 Pada konfigurasi laravel, pengaturan app kalian berada pada file `.env`. Pada file ini kalian bisa langsung mengkoneksikan aplikasi laravel kalian ke database, mengatur url, mengatur smtp yang digunakan untuk mengirim email secara otomatis, dan lainnya.
 
 Pada kali ini kalian akan diajarkan bagaimana cara untuk menyambungkan aplikasi laravel kalian ke database.
@@ -25,7 +26,7 @@ Pada kali ini kalian akan diajarkan bagaimana cara untuk menyambungkan aplikasi 
 2. Sesuaikan `DB_CONNECTION`, `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, serta `DB_PASSWORD` sesuai dengan konfigurasi server kalian. Karena kali ini kita masih menggunakan localhost, maka yang diganti cukup `DB_DATABASE`, diubah sesuai dengan nama database yang kalian gunakan. Contohnya di sini nama database saya adalah belajar_laravel. Nama database bisa kalian dapatkan dengan membukan `localhost/phpmyadmin`, seperti gambar berikut.<br>
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/laravel4.PNG"><br><br>
 
-## Struktur File Laravel
+# Struktur File Laravel
 1. <b>Controller</b><br>
 Controller adalah class di laravel yang berisi logic dari aplikasi. Memiliki beragam fungsi di dalam yang bisa digunakan. Penulisan filename Controller selalu dimulai dengan huruf kapital. File-file controller diletakkan di `app/Http/Controllers`. Untuk menambahkan file Controller, kalian bisa mengetikkan perintah di CMD atau terminal dengan mengetikkan `php artisan make:controller <nama controller>`
 2. <b>Model</b><br>
