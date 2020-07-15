@@ -82,4 +82,63 @@ Selain bisa melihat log perubahan yang telah dilakukan pada repositori, git juga
 Pada gambar diatas kita bisa melihat bahwa ada modifikasi yang dilakukan karena ada tanda `-` diikuti `+`. Selain perintah `git diff` biasa kalian bisa menambahkan argumen untuk melihat perbedaan yang dilakukan berdasar nomor commit, nama file, author dan lain lain yang bisa kalian eksplor lebih lanjut.
 
 ### Membatalkan perubahan
-Tujuan kita menggunakan Git adalah agar kita bisa menyimpan setiap perubahan pada repositori kita agar suatu saat kita ingin kembali ke perubahan sebelumnya karena beberapa alasan bisa dilakukan dengan mudah. Terdapat beberapa perintah yang digunakan untuk melakukan pembatalan perubahan yaitu `git checkout`, `git reset` dan `git revert`.<br>Jika perubahan yang kita lakukan masih belum staged atau commited, kita bisa mengembalikannya menggunakan perintah `git checkout <nama-file>` 
+Tujuan kita menggunakan Git adalah agar kita bisa menyimpan setiap perubahan pada repositori kita agar suatu saat kita ingin kembali ke perubahan sebelumnya karena beberapa alasan bisa dilakukan dengan mudah. Terdapat beberapa perintah yang digunakan untuk melakukan pembatalan perubahan yaitu `git checkout`, `git reset` dan `git revert`.<br>Jika perubahan yang kita lakukan masih belum staged atau commited, kita bisa mengembalikannya menggunakan perintah `git checkout <nama-file>`.
+ 
+Keadaan sebelum di kembalikan.
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git13.png">
+
+Keadaan setelah di checkout.
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git14.png">
+
+Hati-hati dalam menggunakan perintah ini karena perubahan yang sudah kita buat pada file tersebut akan dihapus dan tidak bisa dikembalikan lagi.
+
+Jika perubahan yang kita lakukan sudah dalam keadaan staged maka kita harus menjalankan perintah `git reset <nama-file>` terlebih dahulu untuk mengubah keadannya menjadi modified.
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git15.png">
+
+Kemudian setelah di reset.
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git16.png">
+
+Untuk mempelajari lebih lanjut mengenai pengembalian versi dari file yang telah kalian kerjakan dengan git, kalian bisa mengeksplor lebih lanjut pada [website ini](https://www.petanikode.com/git-revert/)
+
+### Membuat cabang
+Ketika kita bekerja dengan tim menggunakan git maka yang mengubah file dari proyek kita tidak hanya satu orang, akan tetapi oleh banyak orang sehingga mungkin saja terjadi yang dinamakan bentrok(conflict). Agar terhindar dari conflict maka yang bisa kita kerjakan adalah membuat cabang(branch) agar masing masing anggota bisa mengerjakan bagian dari proyeknya dan tidak menyebabkan conflict pada file proyek yang sedang dikerjakan. Untuk membuat cabang baru kita bisa menggunakan perintah `git branch <nama-cabang>`. Kemudian untuk mengecek cabang yang ada kita menggunakan perintah `git branch`. 
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git17.png">
+
+Tanda (*) berarti cabang yang sedang aktif. Untuk berpindah cabang kita bisa menggunakan perintah `git checkout <nama-cabang>`.
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git18.png">
+
+Jika kita sudah selesai melakukan pekerjaan pada cabang yang telah dibuat maka kita bisa menggabungkan cabang tersebut dengan master dengan perintah `git merge <nama-cabang>`.
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git19.png">
+
+### Remote Repositori
+Apakah kalian familiar dengan Github, Gitlab? mereka adalah layanan yang populer digunakan sebagai repoitori secara remote. Layanan remote repositori digunakan untuk memudahkan pekerjaan secara tim dan jarak jauh sehingga bisa berkolaborasi dengan lebih mudah. Kali ini kita akan menggunakan Github sebagai remote repositori kita. Buatlah sebuah repositori pada akun Github kalian.
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git20.png">
+
+Sekarang kita sudah memiliki repositori kosong pada Github kita. Selanjutnya kita ingin mengunggah file pada repositori lokal kita. Agar bisa melakukan hal tersebut kita perlu me-remote repositori kita pada Github menggunakan perintah `git remote add <nama-remote> <URL(SSH/HTTPS)>`. Perbedaan menggunakan SSH dan HTTPS terletak pada waktu kita melakukan upload pada remote repositori kita. Jika menggunakan HTTPS maka kita diminta untuk memasukkan password akun kita setiap saat, sedangkan jika menggunakan SSH kita tidak perlu memasukkan password tapi harus melakukan [konfigurasi SSH Key](https://www.petanikode.com/github-ssh/) terlebih dahulu. 
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git21.png">
+
+Setelah itu kita kirim file yang ada pada repositori lokal kita menggunakan perintah `git push -u <nama-remote> <nama-cabang>`.
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git22.png">
+
+dan bisa kita lihat pada repositori kita di Github sudah ada isinya.
+
+
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/git23.png">
+
+Agar kalian lebih paham dalam menggunakan git kalian bisa melakukan ekplorasi lebih lanjut pada berbagai sumber. Menguasai Git adalah salah satu skill yang esensial yang harus dimiliki oleh setiap programmer agar kalian bisa bekerja dengan tim dan memiliki sistem pencatat versi dari proyek yang sedang kalian kerjakan.
+
+### Referensi
+[https://www.petanikode.com/git-untuk-pemula/](https://www.petanikode.com/git-untuk-pemula/)
+
+
+
