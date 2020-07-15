@@ -173,4 +173,9 @@ Perhatikan line yang berisi `@yield('page_title')`. Pada bagian tersebut kita da
 Jangan lupa menambahkan `@extends('master')` yang berarti kita memakai template dari view `master.blade.php`. Maka halamannya akan muncul seperti berikut saat kita mengakses view `coba.blade.php`.<br>
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/laravel5.PNG"><br><br>
 
-Untuk lebih detail tentang laravel, kalian bisa melihat dokumentasinya di <a href="https://laravel.com/docs/7.x">SINI</a>.
+Untuk lebih detail tentang laravel, kalian bisa melihat dokumentasinya di<br>
+https://laravel.com/docs/7.x<br><br>
+
+Lihat video tutorial di sini:<br>
+https://www.youtube.com/watch?v=XavqEPwVGw4<br>
+https://www.youtube.com/watch?v=PNDzYRjx4aI
