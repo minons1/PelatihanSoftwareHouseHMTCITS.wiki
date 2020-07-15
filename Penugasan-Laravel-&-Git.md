@@ -27,6 +27,7 @@ Sabtu, 25 Juli 2020 pukul 23.59 WIB
 
 ## Link Pengumpulan
 https://forms.gle/LtshM5SdrExDUCHn7
+* Jika tidak memiliki anggota 3, maka isi nama dengan `-` dan NRP `0`
 
 ## Catatan
 Kreasikan sesuai dengan kreatifitas kelompok masing-masing.
