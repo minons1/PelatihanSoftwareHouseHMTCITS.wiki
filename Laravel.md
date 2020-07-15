@@ -42,4 +42,32 @@ Route adalah yang mengatur link pada aplikasi. Route bisa terhubung langsung den
 7. <b>Public</b><br>
 Folder public berisi file-file yang tidak dirahasikan dan bisa diakses sesuka hati. Contohnya file css, banner image, dll. folder public bisa langsung kalian lihat di folder project kalian `public`.
 
+# Routing
+1. Route to View
+   ```
+   Route::get('/cobareturnview', function () {
+       return view('welcome');
+   });
+   ```
+   Saat kalian mengakses `localhost/cobareturnview` maka akan mengembalikan halaman `welcome.blade.php` yang sudah kalian buat.
+
+2. Route to Controller
+   ```
+   Route::get('/cobakecontroller', 'CobaController@index');
+   ```
+   Saat kalian mengakses `localhost/cobakecontroller` maka akan menjalankan fungsi `index` pada class CobaController.
+
+3. Route use Middleware
+   ```
+   Route::group(['middleware' => 'auth'], function() {
+       Route::get('/cobareturnview', function () {
+           return view('welcome');
+       });
+       Route::get('/cobakecontroller', 'CobaController@index');
+   }
+   ```
+   Saat kalian mengakses kedua link yang ada dalam group tersebut, maka akan melewati Middleware `Auth` terlebih dahulu.
+
+Saat kalian melakukan route, pastikan methodnya sesuai apakah itu `get`, `post`, `put`, atau `delete`.
+
 Untuk lebih detail tentang laravel, kalian bisa melihat dokumentasinya di <a href="https://laravel.com/docs/7.x">SINI</a>.
