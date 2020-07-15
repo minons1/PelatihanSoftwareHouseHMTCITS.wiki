@@ -16,3 +16,27 @@
 Terlihat bahwa project laravel terlah berhasil di deploy ke localhost dengan menggunakan port 8000.
 7. Lihat project laravel kalian yang sudah di deploy dengan browser, dengan link `localhost:8000` atau `127.0.0.1:8000`. Maka tampilan yang terlihat akan terlihat seperti berikut.<br>
 <img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/laravel2.PNG"><br><br>
+## Konfigurasi Laravel
+Pada konfigurasi laravel, pengaturan app kalian berada pada file `.env`. Pada file ini kalian bisa langsung mengkoneksikan aplikasi laravel kalian ke database, mengatur url, mengatur smtp yang digunakan untuk mengirim email secara otomatis, dan lainnya.
+
+Pada kali ini kalian akan diajarkan bagaimana cara untuk menyambungkan aplikasi laravel kalian ke database.
+1. Buka file `.env` kalian, makan akan muncul seperti gambar di bawah ini.<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/laravel3.PNG"><br><br>
+2. Sesuaikan `DB_CONNECTION`, `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME`, serta `DB_PASSWORD` sesuai dengan konfigurasi server kalian. Karena kali ini kita masih menggunakan localhost, maka yang diganti cukup `DB_DATABASE`, diubah sesuai dengan nama database yang kalian gunakan. Contohnya di sini nama database saya adalah belajar_laravel. Nama database bisa kalian dapatkan dengan membukan `localhost/phpmyadmin`, seperti gambar berikut.<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/laravel4.PNG"><br><br>
+
+## Struktur File Laravel
+1. <b>Controller</b><br>
+Controller adalah class di laravel yang berisi logic dari aplikasi. Memiliki beragam fungsi di dalam yang bisa digunakan. Penulisan filename Controller selalu dimulai dengan huruf kapital. File-file controller diletakkan di `app/Http/Controllers`. Untuk menambahkan file Controller, kalian bisa mengetikkan perintah di CMD atau terminal dengan mengetikkan `php artisan make:controller <nama controller>`
+2. <b>Model</b><br>
+Model adalah class di laravel yang terhubung ke database. Model juga membentuk struktur data yang di passing pada aplikasi. Penulisan filename Model juga selalu dimulai dengan huruf kapital. File-file controller diletakkan di `app/Http`. Untuk menambahkan file Model, kalian bisa mengetikkan perintah di CMD atau terminal dengan mengetikkan `php artisan make:model <nama model>`. Jika kalian ingin langsung membuat file migration, maka kalian bisa menambahkan perintah `--migration` setelah nama model.
+3. <b>Migration</b><br>
+Migration adalah class yang menyimpan struktur database dari aplikasi kalian. File-file migration diletakkan di `database/migrations`. Untuk membuat file migration, kalian dapat mengetikkan perintah di CMD atau terminal dengan mengetikkan `php artisan make:migration <keterangan>`. Keterangan di sini misalnya seperti `create_users_table`. Untuk menerapkan file migration pada databse, kalian bisa mengetikkan di CMD atau terminal `php artisan migrate`.
+4. <b>View</b><br>
+Sesuai namanya, view adalah file yang nantinya menjadi tampilan pada aplikasi. File view pada laravel berformat `.blade.php`. Kenapa kok bentuknya blade.php? Karena file blade.php berbeda dengan file php pada umumnya. File blade nantinya memudahkan kalian untuk membuat template view, sehingga kalian tidak perlu menulis kodingan yang sama berulang-ulang untuk view. Penulisan filename View selalu dengan huruf non-kapital. File-file view diletakkan di `resources/views`.
+5. <b>Middleware</b></br>
+Middleware merupakan class di laravel yang sering dipanggil untuk melakukan check rutin. Biasanya saat berpindah url, middleware dipakai misalnya untuk melihat session yang aktif agar aplikasi lebih aman. Penulisan filename Middleware selalu dimula dengan huruf kapital. File-file middleware diletakkan di `app/Http/Middleware`.
+6. <b>Route</b><br>
+Route adalah yang mengatur link pada aplikasi. Route bisa terhubung langsung dengan view atau melewati controller terlebih dahulu. Untuk mengatur route, kalian bisa mengubah file pada `routes/web,php`.
+7. <b>Public</b><br>
+Folder public berisi file-file yang tidak dirahasikan dan bisa diakses sesuka hati. Contohnya file css, banner image, dll. folder public bisa langsung kalian lihat di folder project kalian `public`.
