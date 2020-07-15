@@ -35,7 +35,7 @@ Model adalah class di laravel yang terhubung ke database. Model juga membentuk s
 Migration adalah class yang menyimpan struktur database dari aplikasi kalian. File-file migration diletakkan di `database/migrations`. Untuk membuat file migration, kalian dapat mengetikkan perintah di CMD atau terminal dengan mengetikkan `php artisan make:migration <keterangan>`. Keterangan di sini misalnya seperti `create_users_table`. Untuk menerapkan file migration pada databse, kalian bisa mengetikkan di CMD atau terminal `php artisan migrate`.
 4. <b>View</b><br>
 Sesuai namanya, view adalah file yang nantinya menjadi tampilan pada aplikasi. File view pada laravel berformat `.blade.php`. Kenapa kok bentuknya blade.php? Karena file blade.php berbeda dengan file php pada umumnya. File blade nantinya memudahkan kalian untuk membuat template view, sehingga kalian tidak perlu menulis kodingan yang sama berulang-ulang untuk view. Penulisan filename View selalu dengan huruf non-kapital. File-file view diletakkan di `resources/views`.
-5. <b>Middleware</b></br>
+5. <b>Middleware</b><br>
 Middleware merupakan class di laravel yang sering dipanggil untuk melakukan check rutin. Biasanya saat berpindah url, middleware dipakai misalnya untuk melihat session yang aktif agar aplikasi lebih aman. Penulisan filename Middleware selalu dimula dengan huruf kapital. File-file middleware diletakkan di `app/Http/Middleware`.
 6. <b>Route</b><br>
 Route adalah yang mengatur link pada aplikasi. Route bisa terhubung langsung dengan view atau melewati controller terlebih dahulu. Untuk mengatur route, kalian bisa mengubah file pada `routes/web,php`.
