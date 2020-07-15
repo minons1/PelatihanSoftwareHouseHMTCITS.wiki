@@ -41,3 +41,5 @@ Middleware merupakan class di laravel yang sering dipanggil untuk melakukan chec
 Route adalah yang mengatur link pada aplikasi. Route bisa terhubung langsung dengan view atau melewati controller terlebih dahulu. Untuk mengatur route, kalian bisa mengubah file pada `routes/web,php`.
 7. <b>Public</b><br>
 Folder public berisi file-file yang tidak dirahasikan dan bisa diakses sesuka hati. Contohnya file css, banner image, dll. folder public bisa langsung kalian lihat di folder project kalian `public`.
+
+Untuk lebih detail tentang laravel, kalian bisa melihat dokumentasinya di <a href="https://laravel.com/docs/7.x">SINI</a>.
