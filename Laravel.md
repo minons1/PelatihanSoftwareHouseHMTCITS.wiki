@@ -70,4 +70,107 @@ Folder public berisi file-file yang tidak dirahasikan dan bisa diakses sesuka ha
 
 Saat kalian melakukan route, pastikan methodnya sesuai apakah itu `get`, `post`, `put`, atau `delete`.
 
+# Blade View
+Blade pada view di PHP memudahkan kita untuk membuat template tampilan yang dapat memudahkan kita untuk melakukan perubahan pada view dan mempersingkat kodingan kita. Contoh kita memiliki file `master.blade.php` dengan isi sebagai berikut.
+```
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Laravel</title>
+
+        <!-- Fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Nunito:200,600" rel="stylesheet">
+
+        <!-- Styles -->
+        <style>
+            html, body {
+                background-color: #fff;
+                color: #636b6f;
+                font-family: 'Nunito', sans-serif;
+                font-weight: 200;
+                height: 100vh;
+                margin: 0;
+            }
+
+            .full-height {
+                height: 100vh;
+            }
+
+            .flex-center {
+                align-items: center;
+                display: flex;
+                justify-content: center;
+            }
+
+            .position-ref {
+                position: relative;
+            }
+
+            .top-right {
+                position: absolute;
+                right: 10px;
+                top: 18px;
+            }
+
+            .content {
+                text-align: center;
+            }
+
+            .title {
+                font-size: 84px;
+            }
+
+            .links > a {
+                color: #636b6f;
+                padding: 0 25px;
+                font-size: 13px;
+                font-weight: 600;
+                letter-spacing: .1rem;
+                text-decoration: none;
+                text-transform: uppercase;
+            }
+
+            .m-b-md {
+                margin-bottom: 30px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-center position-ref full-height">
+            <div class="content">
+                <div class="title m-b-md">
+                <!-- PERHATIKAN ########################################### -->
+                    @yield('page_title')
+                <!-- PERHATIKAN ########################################### -->
+                </div>
+
+                <div class="links">
+                    <a href="https://laravel.com/docs">Docs</a>
+                    <a href="https://laracasts.com">Laracasts</a>
+                    <a href="https://laravel-news.com">News</a>
+                    <a href="https://blog.laravel.com">Blog</a>
+                    <a href="https://nova.laravel.com">Nova</a>
+                    <a href="https://forge.laravel.com">Forge</a>
+                    <a href="https://vapor.laravel.com">Vapor</a>
+                    <a href="https://github.com/laravel/laravel">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
+```
+Perhatikan line yang berisi `@yield('page_title')`. Pada bagian tersebut kita dapat mengganti bagian tersebut dengan menggunakan `@section('page_title')` pada file blade yang lain. Contohnya kita memiliki halaman `coba.blade.php` dengan isi sebagai berikut.
+```
+@extends('master')
+
+@section('page_title')
+    COBA EXTEND DAN SECTION
+@endsection
+```
+Jangan lupa menambahkan `@extends('master')` yang berarti kita memakai template dari view Maka halamannya akan muncul seperti berikut saat kita mengakses view coba.<br>
+<img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/laravel5.PNG"><br><br>
+
 Untuk lebih detail tentang laravel, kalian bisa melihat dokumentasinya di <a href="https://laravel.com/docs/7.x">SINI</a>.
