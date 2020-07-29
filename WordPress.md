@@ -1,4 +1,4 @@
-## Wordpress
+## WordPress
 ### Mengenal Wordpress
 Wordpress adalah salah satu platform yang biasa digunakan untuk membuat website. Wordpress termasuk daripada CMS(Content Management System). Membuat webiste dengan CMS sangat memudahkan kita karena tidak perlu memahami coding. Wordpress merupakan CMS yang bersifat open source yang berarti dapat digunakan secara gratis dan bebas untuk dimodifikasi. Wordpress juga menyediakan plugin yang memudahkan untuk menambahkan fitur pada website hanya dengan sekali klik. Terdapat dua jenis Wordpress yang tersedia yaitu `wordpress.com` dan `wordpress.org` perbedaannya terletak pada penggunaannya. wordpress.com dapat digunakan secara gratis dan terdapat keterbatasan seperti nama domain, plugin, tema dan beberapa hal lain. Dengan wordpress.org memungkinkan kita untuk bebas membuat apa yang kita inginkan, memang berbayar tapi yang kita bayarkan adalah untuk menyewa hosting dan domain. 
 
