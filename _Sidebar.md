@@ -17,6 +17,6 @@ Modul Pelatihan
     - [GIT](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/GIT)
     - [Tugas](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/Penugasan-Laravel-&-Git)
 5. Wordpress
-    - [WordPress](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/Wordpress)
+    - [WordPress](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/WordPress)
 6. SEO & Web Configuration
     - **Belum Tersedia**
