@@ -21,7 +21,6 @@ Kamis, 6 Agustus 2020 pukul 23.59 WIB
 
 ## Link Pengumpulan
 <a href="https://forms.gle/eREcC8Y4WnWEBTeJ8" target="_blank">https://forms.gle/eREcC8Y4WnWEBTeJ8</a>
-* Jika tidak memiliki anggota 3, maka isi nama dengan `-` dan NRP `0`
 * Untuk kolom link, harus menyertakan `http://` atau `https://`
 
 ## Catatan
