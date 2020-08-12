@@ -86,12 +86,12 @@ Tahapannya sebagai berikut
 4. Pada Port kalian isikan 64000.
 5. Pada Connection Type Pilih SSH.
 <br>Berikut contohnya.
-<br><img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/webconfig15.png">
+<br><img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/webconfig16.png">
 <br>
 6. Klik Open
 7. Setelah itu akan muncul tampilan terminal seperti beirkut. Kemudian masukkan password cPanel
-<br><img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/webconfig15.png">
+<br><img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/webconfig17.png">
 <br>
 8. Setelah itu kalian bisa menggunakan terminal seperti biasanya. Kalian juga dapat langsung menggunakan git seperti biasa.
-<br><img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/webconfig16.png">
+<br><img src="https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/blob/master/img/webconfig18.png">
 <br>
