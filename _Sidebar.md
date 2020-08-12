@@ -20,4 +20,5 @@ Modul Pelatihan
     - [WordPress](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/WordPress)
     - [Tugas](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/Penugasan-Wordpress)
 6. SEO & Web Configuration
+    - [SEO](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/SEO)
     - [Web Configuration](https://github.com/minons1/PelatihanSoftwareHouseHMTCITS/wiki/Web-Configuration)
